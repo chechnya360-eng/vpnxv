@@ -1,9 +1,9 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "title": "Важное обновление",
-  "description": "Что нового:\n● Режим «Взлом Белых Списков»: Автообновление белых списков каждые 65 минут. (включить нажав +)",
+  "description": "Что нового:\n● Оптимизация кода",
   "imageUrl": "https://github.com/chechnya360-eng/vpnxv/blob/main/logo5.png?raw=true",
-  "downloadUrl": "https://github.com/chechnya360-eng/vpnxv/raw/refs/heads/main/WayVPN-95v2.0.apk",
+  "downloadUrl": "https://github.com/chechnya360-eng/vpnxv/raw/refs/heads/main/WayVPN-95v2.1.apk",
   "forceUpdate": true,
   "showLimit": 0,
   "color_backround": "#FFFFFF",
